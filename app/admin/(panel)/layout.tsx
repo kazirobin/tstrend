@@ -5,7 +5,7 @@ import { requireAdminPage } from "@/lib/auth";
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: { default: "Admin", template: "%s | Lunelle Admin" },
+  title: { default: "Admin", template: "%s | TS Trend Collection Admin" },
   robots: { index: false, follow: false },
 };
 

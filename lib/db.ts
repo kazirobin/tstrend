@@ -24,7 +24,7 @@ import type {
 } from "./types";
 import type { OrderInputSchema } from "./validation";
 
-type DbGlobal = typeof globalThis & { __lunelleDb?: Database.Database };
+type DbGlobal = typeof globalThis & { __tstrendDb?: Database.Database };
 const globalForDb = globalThis as DbGlobal;
 
 const SCHEMA_SQL = `
@@ -448,7 +448,7 @@ function openDatabase(): Database.Database {
   const configuredPath = process.env.DATABASE_PATH;
   const dbPath = configuredPath
     ? path.resolve(/* turbopackIgnore: true */ process.cwd(), configuredPath)
-    : path.join(process.cwd(), "data", "lunelle.db");
+    : path.join(process.cwd(), "data", "tstrend.db");
 
   fs.mkdirSync(path.dirname(dbPath), { recursive: true });
   const db = new Database(dbPath);
@@ -460,10 +460,10 @@ function openDatabase(): Database.Database {
 }
 
 export function getDb(): Database.Database {
-  if (!globalForDb.__lunelleDb) {
-    globalForDb.__lunelleDb = openDatabase();
+  if (!globalForDb.__tstrendDb) {
+    globalForDb.__tstrendDb = openDatabase();
   }
-  return globalForDb.__lunelleDb;
+  return globalForDb.__tstrendDb;
 }
 
 export interface ProductQuery {
@@ -642,7 +642,7 @@ export function listOrders(): Order[] {
 
 function generateOrderNumber(db: Database.Database): string {
   for (let attempt = 0; attempt < 8; attempt += 1) {
-    const candidate = `LN-${randomBytes(5).toString("hex").toUpperCase()}`;
+    const candidate = `TS-${randomBytes(5).toString("hex").toUpperCase()}`;
     const exists = db.prepare("SELECT 1 FROM orders WHERE order_number = ?").get(candidate);
     if (!exists) return candidate;
   }

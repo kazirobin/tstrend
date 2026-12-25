@@ -25,7 +25,7 @@ export function OrderLookupForm() {
         id="orderNumber"
         value={value}
         onChange={(event) => setValue(event.target.value)}
-        placeholder="LN-XXXXXXXXXX"
+        placeholder="TS-XXXXXXXXXX"
         className="field flex-1 uppercase"
         autoComplete="off"
       />

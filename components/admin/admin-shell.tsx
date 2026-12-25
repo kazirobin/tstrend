@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useState } from "react";
@@ -43,8 +44,17 @@ export function AdminShell({ children }: { children: React.ReactNode }) {
       <aside className="flex flex-col bg-ink text-paper lg:fixed lg:inset-y-0 lg:w-64">
         <div className="flex items-center justify-between px-5 py-5 lg:block lg:px-6 lg:py-7">
           <div>
-            <Link href="/admin" className="display-title text-2xl font-semibold tracking-[0.04em]">
-              Lunelle
+            <Link href="/admin" className="flex items-center gap-2.5">
+              <Image
+                src="/logo.webp"
+                alt=""
+                width={800}
+                height={652}
+                className="h-10 w-auto shrink-0"
+              />
+              <span className="display-title text-xl font-semibold leading-[0.95] tracking-[0.03em]">
+                TS Trend<span className="block"> Collection</span>
+              </span>
             </Link>
             <p className="mt-0.5 text-[10px] font-bold uppercase tracking-[0.22em] text-sand">
               Store studio

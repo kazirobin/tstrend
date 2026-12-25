@@ -15,7 +15,7 @@ export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   title: "Shop all pieces",
-  description: "Shop dresses, knitwear, outerwear, tops, and bottoms from Lunelle.",
+  description: "Shop dresses, knitwear, outerwear, tops, and bottoms from TS Trend Collection.",
 };
 
 interface ShopPageProps {

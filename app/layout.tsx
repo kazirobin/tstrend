@@ -18,12 +18,22 @@ const sansFont = Manrope({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://tstrendcollection.com"),
+  applicationName: "TS Trend Collection",
   title: {
-    default: "Lunelle — Modern Womenswear in Warm Neutrals",
-    template: "%s | Lunelle",
+    default: "TS Trend Collection — Modern Womenswear in Warm Neutrals",
+    template: "%s | TS Trend Collection",
   },
   description:
-    "Lunelle makes modern womenswear in warm neutrals: satin dresses, soft knits, tailored layers, and easy pieces for every day.",
+    "TS Trend Collection makes modern womenswear in warm neutrals: satin dresses, soft knits, tailored layers, and easy pieces for every day.",
+  openGraph: {
+    type: "website",
+    siteName: "TS Trend Collection",
+    url: "https://tstrendcollection.com",
+    title: "TS Trend Collection — Modern Womenswear in Warm Neutrals",
+    description:
+      "TS Trend Collection makes modern womenswear in warm neutrals: satin dresses, soft knits, tailored layers, and easy pieces for every day.",
+  },
 };
 
 export default function RootLayout({

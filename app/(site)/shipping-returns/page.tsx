@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Shipping and returns",
-  description: "How Lunelle ships orders, how you pay, and how returns work.",
+  description: "How TS Trend Collection ships orders, how you pay, and how returns work.",
 };
 
 export default function ShippingReturnsPage() {
@@ -85,8 +85,14 @@ export default function ShippingReturnsPage() {
               <li className="flex gap-3">
                 <span className="mt-2 size-1 shrink-0 rounded-full bg-clay" />
                 <span>
-                  To start a return, reply to your order email or contact us with your
-                  order number. We will tell you the return address.
+                  To start a return, reply to your order email or write to{" "}
+                  <a
+                    href="mailto:hello@tstrendcollection.com"
+                    className="link-line font-semibold text-ink"
+                  >
+                    hello@tstrendcollection.com
+                  </a>{" "}
+                  with your order number. We will tell you the return address.
                 </span>
               </li>
             </ul>
@@ -100,7 +106,14 @@ export default function ShippingReturnsPage() {
               <Link href="/order" className="link-line font-semibold text-ink">
                 order lookup page
               </Link>{" "}
-              or contact us by email. We reply within one business day.
+              or email us at{" "}
+              <a
+                href="mailto:hello@tstrendcollection.com"
+                className="link-line font-semibold text-ink"
+              >
+                hello@tstrendcollection.com
+              </a>
+              . We reply within one business day.
             </p>
           </section>
         </div>

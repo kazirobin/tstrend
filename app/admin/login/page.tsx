@@ -7,7 +7,7 @@ export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   title: "Admin sign in",
-  description: "Sign in to manage the Lunelle store.",
+  description: "Sign in to manage the TS Trend Collection store.",
   robots: { index: false, follow: false },
 };
 

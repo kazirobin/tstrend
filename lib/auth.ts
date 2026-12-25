@@ -2,7 +2,7 @@ import { createHash, createHmac, timingSafeEqual } from "node:crypto";
 import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 
-const ADMIN_COOKIE = "lunelle_admin";
+const ADMIN_COOKIE = "tstrend_admin";
 const SESSION_SECONDS = 60 * 60 * 12;
 
 function getSessionSecret(): string {

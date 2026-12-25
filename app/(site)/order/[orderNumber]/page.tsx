@@ -14,7 +14,7 @@ export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   title: "Order confirmation",
-  description: "Your Lunelle order details.",
+  description: "Your TS Trend Collection order details.",
 };
 
 interface OrderPageProps {
@@ -38,7 +38,7 @@ export default async function OrderPage({ params }: OrderPageProps) {
         <h1 className="display-title mt-3 text-4xl">We could not find that order</h1>
         <p className="mx-auto mt-4 max-w-md text-sm leading-relaxed text-muted">
           Check the order number from your confirmation and try again. It starts with
-          LN- and has 10 more characters.
+          TS- and has 10 more characters.
         </p>
         <Link href="/order" className="btn btn-primary mt-8">
           Try another number

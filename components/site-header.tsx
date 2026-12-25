@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
@@ -39,7 +40,7 @@ export function SiteHeader() {
       </div>
 
       <div className="border-b border-line bg-paper/95 backdrop-blur">
-        <div className="container-x relative flex h-16 items-center justify-between md:h-20">
+        <div className="container-x relative flex h-16 items-center justify-between gap-2 md:h-20">
           <button
             type="button"
             className="-ml-1 rounded-full p-2 text-ink md:hidden"
@@ -50,11 +51,18 @@ export function SiteHeader() {
             {menuOpen ? <X className="size-5" /> : <Menu className="size-5" />}
           </button>
 
-          <Link
-            href="/"
-            className="display-title absolute left-1/2 -translate-x-1/2 text-[1.9rem] font-semibold tracking-[0.04em] md:static md:left-auto md:translate-x-0 md:text-[2.1rem]"
-          >
-            Lunelle
+          <Link href="/" className="flex min-w-0 items-center gap-2 md:gap-3">
+            <Image
+              src="/logo.webp"
+              alt=""
+              width={800}
+              height={652}
+              priority
+              className="h-10 w-auto shrink-0 md:h-14"
+            />
+            <span className="display-title text-[1.05rem] font-semibold leading-[0.95] tracking-[0.03em] md:text-2xl md:leading-none">
+              TS Trend<span className="block md:inline"> Collection</span>
+            </span>
           </Link>
 
           <nav className="hidden items-center gap-8 md:flex" aria-label="Main menu">

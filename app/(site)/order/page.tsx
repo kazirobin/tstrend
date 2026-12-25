@@ -3,7 +3,7 @@ import { OrderLookupForm } from "@/components/order-lookup-form";
 
 export const metadata: Metadata = {
   title: "Find your order",
-  description: "Look up a Lunelle order with your order number.",
+  description: "Look up a TS Trend Collection order with your order number.",
 };
 
 export default function OrderLookupPage() {
@@ -13,7 +13,7 @@ export default function OrderLookupPage() {
         <p className="eyebrow">Order lookup</p>
         <h1 className="display-title mt-3 text-4xl sm:text-5xl">Find your order</h1>
         <p className="mx-auto mt-4 max-w-md text-sm leading-relaxed text-muted">
-          Enter the order number from your confirmation. It starts with LN- and has
+          Enter the order number from your confirmation. It starts with TS- and has
           10 more characters.
         </p>
         <div className="mx-auto max-w-md text-left">

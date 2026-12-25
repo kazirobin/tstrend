@@ -253,7 +253,7 @@ export default function HomePage() {
               Fewer pieces. Better pieces.
             </h2>
             <p className="mt-5 max-w-md text-[15px] leading-relaxed text-paper/75">
-              Lunelle began with a simple idea: a small wardrobe of warm, wearable
+              TS Trend Collection began with a simple idea: a small wardrobe of warm, wearable
               pieces should be enough. We choose soft fabrics, calm colours, and
               shapes that feel good from morning to evening.
             </p>

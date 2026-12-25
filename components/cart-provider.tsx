@@ -10,7 +10,7 @@ import {
 import { calculateShipping, MAX_ITEM_QUANTITY } from "@/lib/catalog";
 import type { CartItem } from "@/lib/types";
 
-const STORAGE_KEY = "lunelle_cart_v1";
+const STORAGE_KEY = "tstrend_cart_v1";
 
 interface CartContextValue {
   items: CartItem[];

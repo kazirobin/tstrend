@@ -1,8 +1,8 @@
 {
-  "name": "lunelle",
+  "name": "ts-trend-collection",
   "version": "1.0.0",
   "private": true,
-  "description": "Lunelle womenswear store. Built with Next.js, SQLite, and Tailwind CSS.",
+  "description": "TS Trend Collection womenswear store. Built with Next.js, SQLite, and Tailwind CSS.",
   "scripts": {
     "dev": "next dev -H 127.0.0.1",
     "build": "next build",

@@ -18,4 +18,6 @@ All product and lifestyle photos in `public/images` come from [Pexels](https://w
 | `hero.jpg` | https://www.pexels.com/photo/31030439/ |
 | `story.jpg` | https://www.pexels.com/photo/8989555/ |
 
+The logo in `public/logo.webp` and the site icon in `app/icon.svg` belong to TS Trend Collection.
+
 Fonts (Cormorant Garamond and Manrope) are loaded from Google Fonts under the SIL Open Font License.

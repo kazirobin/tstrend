@@ -5,7 +5,7 @@ import { ArrowRight } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Our story",
-  description: "Lunelle makes modern womenswear in warm neutrals, in small runs.",
+  description: "TS Trend Collection makes modern womenswear in warm neutrals, in small runs.",
 };
 
 const VALUES = [
@@ -34,7 +34,7 @@ export default function AboutPage() {
               Modern womenswear in warm neutrals.
             </h1>
             <p className="mt-6 max-w-lg text-[15px] leading-relaxed text-muted">
-              Lunelle is a small label with a simple idea: a wardrobe of warm, wearable
+              TS Trend Collection is a small label with a simple idea: a wardrobe of warm, wearable
               pieces should be enough. We design each season around soft fabrics, calm
               colours, and shapes that work from morning to evening.
             </p>
@@ -74,7 +74,7 @@ export default function AboutPage() {
             Wear it often
           </p>
           <h2 className="display-title mx-auto mt-4 max-w-2xl text-4xl sm:text-5xl">
-            We would love to see how you style Lunelle.
+            We would love to see how you style TS Trend Collection.
           </h2>
           <p className="mx-auto mt-5 max-w-md text-sm leading-relaxed text-paper/70">
             Start with a satin slip, a soft knit, or a tailored blazer. Build your

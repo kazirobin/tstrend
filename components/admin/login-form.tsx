@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
@@ -43,6 +44,20 @@ export function LoginForm() {
 
   return (
     <div className="w-full max-w-md">
+      <div className="mb-6 flex flex-col items-center text-center">
+        <Image
+          src="/logo.webp"
+          alt="TS Trend Collection"
+          width={800}
+          height={652}
+          priority
+          className="h-24 w-auto"
+        />
+        <p className="display-title mt-1 text-2xl font-semibold tracking-[0.03em]">
+          TS Trend Collection
+        </p>
+      </div>
+
       <div className="card-soft p-7 sm:p-9">
         <span className="flex size-12 items-center justify-center rounded-full bg-cream text-clay">
           <Lock className="size-5" strokeWidth={1.7} />
